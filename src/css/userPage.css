@@ -1,0 +1,585 @@
+.user-page {
+  min-height: 100vh;
+  padding: 65px 0 90px;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(34, 211, 238, 0.08),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(59, 130, 246, 0.08),
+      transparent 30%
+    ),
+    #070b16;
+  color: #f1f5f9;
+  font-family: "Inter", sans-serif;
+}
+
+.user-page .MuiContainer-root {
+  max-width: 1250px;
+}
+
+/* MAIN LAYOUT */
+
+.my-page-frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.85fr);
+  gap: 35px;
+  align-items: start;
+}
+
+.my-page-left {
+  width: 100%;
+  min-width: 0;
+}
+
+.my-page-right {
+  padding-top: 80px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* LEFT SIDE - SETTINGS */
+
+.menu-name {
+  margin-bottom: 25px;
+}
+
+.menu-name h2 {
+  position: relative;
+  margin: 0;
+  padding-bottom: 18px;
+  color: #f8fafc;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.menu-name h2::after {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  left: 0;
+  width: 65px;
+  height: 3px;
+  border-radius: 5px;
+  background: #75a9ff;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+}
+
+/* SETTINGS CONTAINER */
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 32px;
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(17, 27, 48, 0.98),
+    rgba(10, 17, 32, 0.98)
+  );
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.3);
+}
+
+/* IMAGE SECTION */
+
+.member-media-frame {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 14px;
+  background: rgba(30, 41, 59, 0.35);
+}
+
+.mb-image {
+  width: 115px;
+  height: 115px;
+  flex-shrink: 0;
+  border: 3px solid #75a9ff;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #1e293b;
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.18);
+}
+
+.media-change-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.media-change-box span {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.media-change-box p {
+  margin: 5px 0;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.upload-button.MuiButton-root {
+  margin-top: 10px;
+  padding: 8px 17px;
+  border: 1px solid #75a9ff;
+  border-radius: 8px;
+  color: #22d3ee;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+  transition: all 0.25s ease;
+}
+
+.upload-button.MuiButton-root:hover {
+  border-color: #75a9ff;
+  background: #75a9ff;
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.15);
+}
+
+/* INPUT FRAME */
+
+.input-frame {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+.long-input,
+.short-input {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 10px;
+}
+
+.spec-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.spec-input,
+.spec-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  outline: none;
+  border: 1px solid #29364d;
+  border-radius: 9px;
+  background: #0b1220;
+  color: #f1f5f9;
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.25s ease;
+}
+
+.spec-input {
+  height: 49px;
+}
+
+.spec-input::placeholder,
+.spec-textarea::placeholder {
+  color: #64748b;
+}
+
+.spec-input:hover,
+.spec-textarea:hover {
+  border-color: #475569;
+}
+
+.spec-input:focus,
+.spec-textarea:focus {
+  border-color: #75a9ff;
+  background: #0d1729;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.09);
+}
+
+.spec-textarea {
+  min-height: 125px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.character-count {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* ACTION BUTTONS */
+
+.save-box {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 13px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.reset-button.MuiButton-root,
+.save-button.MuiButton-root {
+  min-width: 125px;
+  height: 44px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 750;
+  text-transform: none;
+  transition: all 0.25s ease;
+}
+
+.reset-button.MuiButton-root {
+  border: 1px solid #475569;
+  color: #cbd5e1;
+}
+
+.reset-button.MuiButton-root:hover {
+  border-color: #94a3b8;
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.save-button.MuiButton-root {
+  border: 1px solid #75a9ff;
+  background: #75a9ff;
+  color: #06121c;
+  box-shadow: 0 5px 18px rgba(6, 182, 212, 0.18);
+}
+
+.save-button.MuiButton-root:hover {
+  background: linear-gradient(135deg, #06b6d4, #22d3ee);
+  box-shadow: 0 7px 23px rgba(6, 182, 212, 0.3);
+  transform: translateY(-2px);
+}
+
+.save-button.MuiButton-root.Mui-disabled,
+.reset-button.MuiButton-root.Mui-disabled {
+  opacity: 0.5;
+}
+
+/* RIGHT SIDE */
+
+.order-info-box {
+  position: sticky;
+  top: 100px;
+  overflow: visible;
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #101b2e, #070d19);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.preview-cover {
+  height: 65px;
+  border-radius: 19px 19px 0 0;
+}
+
+.preview-profile-content {
+  padding: 0 27px 27px;
+}
+
+.order-user-img {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin-top: -65px;
+  margin-bottom: 14px;
+  z-index: 2;
+}
+
+.order-user-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 2px solid #75a9ff;
+  border-radius: 50%;
+  background: #101b2e;
+}
+
+/* PROFILE COVER  */
+
+.cover-decoration {
+  position: absolute;
+  top: -75px;
+  right: -55px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 20px rgba(34, 211, 238, 0.025),
+    0 0 0 40px rgba(34, 211, 238, 0.025);
+}
+
+/* PROFILE CONTENT */
+
+.preview-profile-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 27px 25px;
+}
+
+.order-user-img {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin-top: -55px;
+  margin-bottom: 15px;
+}
+
+.order-user-avatar {
+  width: 100%;
+  height: 100%;
+  border: 4px solid #111d32;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #1e293b;
+  box-shadow: 0 0 0 2px #75a9ff;
+}
+
+.order-user-icon-box {
+  position: absolute;
+  right: -4px;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 33px;
+  height: 33px;
+  border: 3px solid #111d32;
+  border-radius: 50%;
+  background: #75a9ff;
+}
+
+.order-user-icon-box img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+
+.order-user-name {
+  margin: 0 0 10px;
+  color: #f8fafc;
+  font-size: 21px;
+  font-weight: 850;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.member-type-chip.MuiChip-root {
+  height: 25px;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 20px;
+  background: rgba(34, 211, 238, 0.1);
+  color: #22d3ee;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.member-type-chip .MuiChip-label {
+  padding: 0 12px;
+}
+
+/* ADDRESS */
+
+.preview-address {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 17px;
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+}
+
+.preview-address svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: #22d3ee;
+}
+
+.preview-address span {
+  overflow-wrap: anywhere;
+}
+
+/* SOCIAL MEDIA */
+
+.user-media-box {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+  margin-top: 23px;
+}
+
+.user-media-box svg {
+  width: 19px;
+  height: 19px;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.user-media-box svg:hover {
+  color: #22d3ee;
+  filter: drop-shadow(0 0 5px rgba(34, 211, 238, 0.5));
+  transform: translateY(-3px);
+}
+
+.preview-divider {
+  width: 100%;
+  height: 1px;
+  margin: 23px 0;
+  background: linear-gradient(90deg, transparent, #75a9ff, transparent);
+}
+
+.preview-description {
+  width: 100%;
+}
+
+.preview-description span {
+  display: block;
+  margin-bottom: 10px;
+  color: #22d3ee;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.preview-description p {
+  margin: 0;
+  color: #a8b5c9;
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* CARD FOOTER */
+
+.preview-footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 27px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.preview-footer strong {
+  color: #22d3ee;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+@media screen and (max-width: 1000px) {
+  .my-page-frame {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .order-info-box {
+    position: relative;
+    top: auto;
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .user-page {
+    padding: 35px 0 55px;
+  }
+
+  .settings {
+    padding: 20px 16px;
+    gap: 22px;
+  }
+
+  .menu-name h2 {
+    font-size: 21px;
+  }
+
+  .member-media-frame {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .media-change-box {
+    align-items: center;
+  }
+
+  .input-frame {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .long-input,
+  .short-input {
+    width: 100%;
+  }
+
+  .save-box {
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .reset-button.MuiButton-root,
+  .save-button.MuiButton-root {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .preview-cover {
+    height: 140px;
+  }
+
+  .preview-profile-content {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .settings {
+    padding: 17px 12px;
+  }
+
+  .mb-image {
+    width: 95px;
+    height: 95px;
+  }
+
+  .save-box {
+    flex-direction: column;
+  }
+
+  .reset-button.MuiButton-root,
+  .save-button.MuiButton-root {
+    width: 100%;
+  }
+}
